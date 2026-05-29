@@ -1,0 +1,1068 @@
+[
+  {
+    "id": "1",
+    "title": "Fone Bluetooth Pro 1",
+    "description": "Fone Bluetooth Pro com qualidade premium, ideal para uso diário. Categoria eletronicos.",
+    "price": 27.2,
+    "image": {
+      "src": "/images/prod-1-800.svg",
+      "srcSet": "/images/prod-1-400.svg 400w, /images/prod-1-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Fone Bluetooth Pro — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "eletronicos",
+    "tags": [
+      "sustentavel"
+    ],
+    "createdAt": "2024-02-02T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "2",
+    "title": "Smartwatch Fit 2",
+    "description": "Smartwatch Fit com qualidade premium, ideal para uso diário. Categoria eletronicos.",
+    "price": 34.5,
+    "image": {
+      "src": "/images/prod-2-800.svg",
+      "srcSet": "/images/prod-2-400.svg 400w, /images/prod-2-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Smartwatch Fit — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "eletronicos",
+    "tags": [
+      "premium"
+    ],
+    "createdAt": "2024-03-03T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "3",
+    "title": "Teclado Mecânico 3",
+    "description": "Teclado Mecânico com qualidade premium, ideal para uso diário. Categoria eletronicos.",
+    "price": 41.8,
+    "image": {
+      "src": "/images/prod-3-800.svg",
+      "srcSet": "/images/prod-3-400.svg 400w, /images/prod-3-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Teclado Mecânico — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "eletronicos",
+    "tags": [
+      "compacto",
+      "destaque"
+    ],
+    "createdAt": "2024-04-04T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "4",
+    "title": "Monitor 27\" 4",
+    "description": "Monitor 27\" com qualidade premium, ideal para uso diário. Categoria eletronicos.",
+    "price": 49.1,
+    "image": {
+      "src": "/images/prod-4-800.svg",
+      "srcSet": "/images/prod-4-400.svg 400w, /images/prod-4-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Monitor 27\" — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "eletronicos",
+    "tags": [
+      "wireless"
+    ],
+    "createdAt": "2024-05-05T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "5",
+    "title": "Webcam HD 5",
+    "description": "Webcam HD com qualidade premium, ideal para uso diário. Categoria eletronicos.",
+    "price": 56.4,
+    "image": {
+      "src": "/images/prod-5-800.svg",
+      "srcSet": "/images/prod-5-400.svg 400w, /images/prod-5-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Webcam HD — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "eletronicos",
+    "tags": [
+      "edicao-limitada"
+    ],
+    "createdAt": "2024-06-06T03:00:00.000Z",
+    "isNew": true,
+    "isOnSale": false
+  },
+  {
+    "id": "6",
+    "title": "Mouse Ergonômico 6",
+    "description": "Mouse Ergonômico com qualidade premium, ideal para uso diário. Categoria eletronicos.",
+    "price": 63.7,
+    "image": {
+      "src": "/images/prod-6-800.svg",
+      "srcSet": "/images/prod-6-400.svg 400w, /images/prod-6-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Mouse Ergonômico — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "eletronicos",
+    "tags": [
+      "bestseller",
+      "destaque"
+    ],
+    "createdAt": "2024-07-07T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "7",
+    "title": "Hub USB-C 7",
+    "description": "Hub USB-C com qualidade premium, ideal para uso diário. Categoria eletronicos.",
+    "price": 71,
+    "image": {
+      "src": "/images/prod-7-800.svg",
+      "srcSet": "/images/prod-7-400.svg 400w, /images/prod-7-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Hub USB-C — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "eletronicos",
+    "tags": [
+      "sustentavel"
+    ],
+    "createdAt": "2024-08-08T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": true
+  },
+  {
+    "id": "8",
+    "title": "Caixa de Som 8",
+    "description": "Caixa de Som com qualidade premium, ideal para uso diário. Categoria eletronicos.",
+    "price": 78.3,
+    "image": {
+      "src": "/images/prod-8-800.svg",
+      "srcSet": "/images/prod-8-400.svg 400w, /images/prod-8-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Caixa de Som — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "eletronicos",
+    "tags": [
+      "premium"
+    ],
+    "createdAt": "2024-09-09T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "9",
+    "title": "Tablet 10\" 9",
+    "description": "Tablet 10\" com qualidade premium, ideal para uso diário. Categoria eletronicos.",
+    "price": 85.6,
+    "image": {
+      "src": "/images/prod-9-800.svg",
+      "srcSet": "/images/prod-9-400.svg 400w, /images/prod-9-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Tablet 10\" — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "eletronicos",
+    "tags": [
+      "compacto",
+      "destaque"
+    ],
+    "createdAt": "2024-10-10T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "10",
+    "title": "Carregador Rápido 10",
+    "description": "Carregador Rápido com qualidade premium, ideal para uso diário. Categoria eletronicos.",
+    "price": 92.9,
+    "image": {
+      "src": "/images/prod-10-800.svg",
+      "srcSet": "/images/prod-10-400.svg 400w, /images/prod-10-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Carregador Rápido — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "eletronicos",
+    "tags": [
+      "wireless"
+    ],
+    "createdAt": "2024-11-11T03:00:00.000Z",
+    "isNew": true,
+    "isOnSale": false
+  },
+  {
+    "id": "11",
+    "title": "Camiseta Algodão 11",
+    "description": "Camiseta Algodão com qualidade premium, ideal para uso diário. Categoria moda.",
+    "price": 100.2,
+    "image": {
+      "src": "/images/prod-11-800.svg",
+      "srcSet": "/images/prod-11-400.svg 400w, /images/prod-11-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Camiseta Algodão — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "moda",
+    "tags": [
+      "edicao-limitada"
+    ],
+    "createdAt": "2024-12-12T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "12",
+    "title": "Jaqueta Corta-Vento 12",
+    "description": "Jaqueta Corta-Vento com qualidade premium, ideal para uso diário. Categoria moda.",
+    "price": 107.5,
+    "image": {
+      "src": "/images/prod-12-800.svg",
+      "srcSet": "/images/prod-12-400.svg 400w, /images/prod-12-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Jaqueta Corta-Vento — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "moda",
+    "tags": [
+      "bestseller",
+      "destaque"
+    ],
+    "createdAt": "2024-01-13T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "13",
+    "title": "Tênis Running 13",
+    "description": "Tênis Running com qualidade premium, ideal para uso diário. Categoria moda.",
+    "price": 114.8,
+    "image": {
+      "src": "/images/prod-13-800.svg",
+      "srcSet": "/images/prod-13-400.svg 400w, /images/prod-13-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Tênis Running — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "moda",
+    "tags": [
+      "sustentavel"
+    ],
+    "createdAt": "2024-02-14T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "14",
+    "title": "Boné Esportivo 14",
+    "description": "Boné Esportivo com qualidade premium, ideal para uso diário. Categoria moda.",
+    "price": 122.1,
+    "image": {
+      "src": "/images/prod-14-800.svg",
+      "srcSet": "/images/prod-14-400.svg 400w, /images/prod-14-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Boné Esportivo — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "moda",
+    "tags": [
+      "premium"
+    ],
+    "createdAt": "2024-03-15T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": true
+  },
+  {
+    "id": "15",
+    "title": "Calça Jeans 15",
+    "description": "Calça Jeans com qualidade premium, ideal para uso diário. Categoria moda.",
+    "price": 129.4,
+    "image": {
+      "src": "/images/prod-15-800.svg",
+      "srcSet": "/images/prod-15-400.svg 400w, /images/prod-15-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Calça Jeans — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "moda",
+    "tags": [
+      "compacto",
+      "destaque"
+    ],
+    "createdAt": "2024-04-16T03:00:00.000Z",
+    "isNew": true,
+    "isOnSale": false
+  },
+  {
+    "id": "16",
+    "title": "Vestido Casual 16",
+    "description": "Vestido Casual com qualidade premium, ideal para uso diário. Categoria moda.",
+    "price": 136.7,
+    "image": {
+      "src": "/images/prod-16-800.svg",
+      "srcSet": "/images/prod-16-400.svg 400w, /images/prod-16-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Vestido Casual — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "moda",
+    "tags": [
+      "wireless"
+    ],
+    "createdAt": "2024-05-17T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "17",
+    "title": "Moletom Premium 17",
+    "description": "Moletom Premium com qualidade premium, ideal para uso diário. Categoria moda.",
+    "price": 144,
+    "image": {
+      "src": "/images/prod-17-800.svg",
+      "srcSet": "/images/prod-17-400.svg 400w, /images/prod-17-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Moletom Premium — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "moda",
+    "tags": [
+      "edicao-limitada"
+    ],
+    "createdAt": "2024-06-18T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "18",
+    "title": "Sandália Confort 18",
+    "description": "Sandália Confort com qualidade premium, ideal para uso diário. Categoria moda.",
+    "price": 151.3,
+    "image": {
+      "src": "/images/prod-18-800.svg",
+      "srcSet": "/images/prod-18-400.svg 400w, /images/prod-18-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Sandália Confort — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "moda",
+    "tags": [
+      "bestseller",
+      "destaque"
+    ],
+    "createdAt": "2024-07-19T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "19",
+    "title": "Relógio Clássico 19",
+    "description": "Relógio Clássico com qualidade premium, ideal para uso diário. Categoria moda.",
+    "price": 158.6,
+    "image": {
+      "src": "/images/prod-19-800.svg",
+      "srcSet": "/images/prod-19-400.svg 400w, /images/prod-19-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Relógio Clássico — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "moda",
+    "tags": [
+      "sustentavel"
+    ],
+    "createdAt": "2024-08-20T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "20",
+    "title": "Cinto Couro 20",
+    "description": "Cinto Couro com qualidade premium, ideal para uso diário. Categoria moda.",
+    "price": 165.9,
+    "image": {
+      "src": "/images/prod-20-800.svg",
+      "srcSet": "/images/prod-20-400.svg 400w, /images/prod-20-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Cinto Couro — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "moda",
+    "tags": [
+      "premium"
+    ],
+    "createdAt": "2024-09-21T03:00:00.000Z",
+    "isNew": true,
+    "isOnSale": false
+  },
+  {
+    "id": "21",
+    "title": "Luminária LED 21",
+    "description": "Luminária LED com qualidade premium, ideal para uso diário. Categoria casa.",
+    "price": 173.2,
+    "image": {
+      "src": "/images/prod-21-800.svg",
+      "srcSet": "/images/prod-21-400.svg 400w, /images/prod-21-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Luminária LED — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "casa",
+    "tags": [
+      "compacto",
+      "destaque"
+    ],
+    "createdAt": "2024-10-22T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": true
+  },
+  {
+    "id": "22",
+    "title": "Jogo de Panelas 22",
+    "description": "Jogo de Panelas com qualidade premium, ideal para uso diário. Categoria casa.",
+    "price": 180.5,
+    "image": {
+      "src": "/images/prod-22-800.svg",
+      "srcSet": "/images/prod-22-400.svg 400w, /images/prod-22-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Jogo de Panelas — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "casa",
+    "tags": [
+      "wireless"
+    ],
+    "createdAt": "2024-11-23T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "23",
+    "title": "Organizador Modular 23",
+    "description": "Organizador Modular com qualidade premium, ideal para uso diário. Categoria casa.",
+    "price": 187.8,
+    "image": {
+      "src": "/images/prod-23-800.svg",
+      "srcSet": "/images/prod-23-400.svg 400w, /images/prod-23-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Organizador Modular — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "casa",
+    "tags": [
+      "edicao-limitada"
+    ],
+    "createdAt": "2024-12-24T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "24",
+    "title": "Tapete Antiderrapante 24",
+    "description": "Tapete Antiderrapante com qualidade premium, ideal para uso diário. Categoria casa.",
+    "price": 195.1,
+    "image": {
+      "src": "/images/prod-24-800.svg",
+      "srcSet": "/images/prod-24-400.svg 400w, /images/prod-24-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Tapete Antiderrapante — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "casa",
+    "tags": [
+      "bestseller",
+      "destaque"
+    ],
+    "createdAt": "2024-01-25T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "25",
+    "title": "Cortina Blackout 25",
+    "description": "Cortina Blackout com qualidade premium, ideal para uso diário. Categoria casa.",
+    "price": 202.4,
+    "image": {
+      "src": "/images/prod-25-800.svg",
+      "srcSet": "/images/prod-25-400.svg 400w, /images/prod-25-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Cortina Blackout — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "casa",
+    "tags": [
+      "sustentavel"
+    ],
+    "createdAt": "2024-02-26T03:00:00.000Z",
+    "isNew": true,
+    "isOnSale": false
+  },
+  {
+    "id": "26",
+    "title": "Vaso Decorativo 26",
+    "description": "Vaso Decorativo com qualidade premium, ideal para uso diário. Categoria casa.",
+    "price": 209.7,
+    "image": {
+      "src": "/images/prod-26-800.svg",
+      "srcSet": "/images/prod-26-400.svg 400w, /images/prod-26-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Vaso Decorativo — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "casa",
+    "tags": [
+      "premium"
+    ],
+    "createdAt": "2024-03-27T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "27",
+    "title": "Travesseiro Memory 27",
+    "description": "Travesseiro Memory com qualidade premium, ideal para uso diário. Categoria casa.",
+    "price": 217,
+    "image": {
+      "src": "/images/prod-27-800.svg",
+      "srcSet": "/images/prod-27-400.svg 400w, /images/prod-27-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Travesseiro Memory — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "casa",
+    "tags": [
+      "compacto",
+      "destaque"
+    ],
+    "createdAt": "2024-04-28T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "28",
+    "title": "Kit Toalhas 28",
+    "description": "Kit Toalhas com qualidade premium, ideal para uso diário. Categoria casa.",
+    "price": 224.3,
+    "image": {
+      "src": "/images/prod-28-800.svg",
+      "srcSet": "/images/prod-28-400.svg 400w, /images/prod-28-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Kit Toalhas — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "casa",
+    "tags": [
+      "wireless"
+    ],
+    "createdAt": "2024-05-01T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": true
+  },
+  {
+    "id": "29",
+    "title": "Purificador Ar 29",
+    "description": "Purificador Ar com qualidade premium, ideal para uso diário. Categoria casa.",
+    "price": 231.6,
+    "image": {
+      "src": "/images/prod-29-800.svg",
+      "srcSet": "/images/prod-29-400.svg 400w, /images/prod-29-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Purificador Ar — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "casa",
+    "tags": [
+      "edicao-limitada"
+    ],
+    "createdAt": "2024-06-02T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "30",
+    "title": "Espelho Redondo 30",
+    "description": "Espelho Redondo com qualidade premium, ideal para uso diário. Categoria casa.",
+    "price": 238.9,
+    "image": {
+      "src": "/images/prod-30-800.svg",
+      "srcSet": "/images/prod-30-400.svg 400w, /images/prod-30-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Espelho Redondo — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "casa",
+    "tags": [
+      "bestseller",
+      "destaque"
+    ],
+    "createdAt": "2024-07-03T03:00:00.000Z",
+    "isNew": true,
+    "isOnSale": false
+  },
+  {
+    "id": "31",
+    "title": "Bola Futebol 31",
+    "description": "Bola Futebol com qualidade premium, ideal para uso diário. Categoria esportes.",
+    "price": 246.2,
+    "image": {
+      "src": "/images/prod-31-800.svg",
+      "srcSet": "/images/prod-31-400.svg 400w, /images/prod-31-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Bola Futebol — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "esportes",
+    "tags": [
+      "sustentavel"
+    ],
+    "createdAt": "2024-08-04T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "32",
+    "title": "Halter 5kg 32",
+    "description": "Halter 5kg com qualidade premium, ideal para uso diário. Categoria esportes.",
+    "price": 253.5,
+    "image": {
+      "src": "/images/prod-32-800.svg",
+      "srcSet": "/images/prod-32-400.svg 400w, /images/prod-32-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Halter 5kg — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "esportes",
+    "tags": [
+      "premium"
+    ],
+    "createdAt": "2024-09-05T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "33",
+    "title": "Colchonete Yoga 33",
+    "description": "Colchonete Yoga com qualidade premium, ideal para uso diário. Categoria esportes.",
+    "price": 260.8,
+    "image": {
+      "src": "/images/prod-33-800.svg",
+      "srcSet": "/images/prod-33-400.svg 400w, /images/prod-33-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Colchonete Yoga — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "esportes",
+    "tags": [
+      "compacto",
+      "destaque"
+    ],
+    "createdAt": "2024-10-06T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "34",
+    "title": "Garrafa Térmica 34",
+    "description": "Garrafa Térmica com qualidade premium, ideal para uso diário. Categoria esportes.",
+    "price": 268.1,
+    "image": {
+      "src": "/images/prod-34-800.svg",
+      "srcSet": "/images/prod-34-400.svg 400w, /images/prod-34-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Garrafa Térmica — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "esportes",
+    "tags": [
+      "wireless"
+    ],
+    "createdAt": "2024-11-07T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "35",
+    "title": "Luvas Boxe 35",
+    "description": "Luvas Boxe com qualidade premium, ideal para uso diário. Categoria esportes.",
+    "price": 275.4,
+    "image": {
+      "src": "/images/prod-35-800.svg",
+      "srcSet": "/images/prod-35-400.svg 400w, /images/prod-35-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Luvas Boxe — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "esportes",
+    "tags": [
+      "edicao-limitada"
+    ],
+    "createdAt": "2024-12-08T03:00:00.000Z",
+    "isNew": true,
+    "isOnSale": true
+  },
+  {
+    "id": "36",
+    "title": "Bicicleta Ergométrica 36",
+    "description": "Bicicleta Ergométrica com qualidade premium, ideal para uso diário. Categoria esportes.",
+    "price": 282.7,
+    "image": {
+      "src": "/images/prod-36-800.svg",
+      "srcSet": "/images/prod-36-400.svg 400w, /images/prod-36-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Bicicleta Ergométrica — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "esportes",
+    "tags": [
+      "bestseller",
+      "destaque"
+    ],
+    "createdAt": "2024-01-09T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "37",
+    "title": "Corda Pular 37",
+    "description": "Corda Pular com qualidade premium, ideal para uso diário. Categoria esportes.",
+    "price": 290,
+    "image": {
+      "src": "/images/prod-37-800.svg",
+      "srcSet": "/images/prod-37-400.svg 400w, /images/prod-37-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Corda Pular — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "esportes",
+    "tags": [
+      "sustentavel"
+    ],
+    "createdAt": "2024-02-10T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "38",
+    "title": "Kit Musculação 38",
+    "description": "Kit Musculação com qualidade premium, ideal para uso diário. Categoria esportes.",
+    "price": 297.3,
+    "image": {
+      "src": "/images/prod-38-800.svg",
+      "srcSet": "/images/prod-38-400.svg 400w, /images/prod-38-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Kit Musculação — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "esportes",
+    "tags": [
+      "premium"
+    ],
+    "createdAt": "2024-03-11T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "39",
+    "title": "Capa Chuva 39",
+    "description": "Capa Chuva com qualidade premium, ideal para uso diário. Categoria esportes.",
+    "price": 304.6,
+    "image": {
+      "src": "/images/prod-39-800.svg",
+      "srcSet": "/images/prod-39-400.svg 400w, /images/prod-39-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Capa Chuva — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "esportes",
+    "tags": [
+      "compacto",
+      "destaque"
+    ],
+    "createdAt": "2024-04-12T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "40",
+    "title": "Mochila Trail 40",
+    "description": "Mochila Trail com qualidade premium, ideal para uso diário. Categoria esportes.",
+    "price": 311.9,
+    "image": {
+      "src": "/images/prod-40-800.svg",
+      "srcSet": "/images/prod-40-400.svg 400w, /images/prod-40-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Mochila Trail — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "esportes",
+    "tags": [
+      "wireless"
+    ],
+    "createdAt": "2024-05-13T03:00:00.000Z",
+    "isNew": true,
+    "isOnSale": false
+  },
+  {
+    "id": "41",
+    "title": "Guia JavaScript 41",
+    "description": "Guia JavaScript com qualidade premium, ideal para uso diário. Categoria livros.",
+    "price": 319.2,
+    "image": {
+      "src": "/images/prod-41-800.svg",
+      "srcSet": "/images/prod-41-400.svg 400w, /images/prod-41-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Guia JavaScript — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "livros",
+    "tags": [
+      "edicao-limitada"
+    ],
+    "createdAt": "2024-06-14T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "42",
+    "title": "Arquitetura Web 42",
+    "description": "Arquitetura Web com qualidade premium, ideal para uso diário. Categoria livros.",
+    "price": 326.5,
+    "image": {
+      "src": "/images/prod-42-800.svg",
+      "srcSet": "/images/prod-42-400.svg 400w, /images/prod-42-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Arquitetura Web — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "livros",
+    "tags": [
+      "bestseller",
+      "destaque"
+    ],
+    "createdAt": "2024-07-15T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": true
+  },
+  {
+    "id": "43",
+    "title": "Design Patterns 43",
+    "description": "Design Patterns com qualidade premium, ideal para uso diário. Categoria livros.",
+    "price": 333.8,
+    "image": {
+      "src": "/images/prod-43-800.svg",
+      "srcSet": "/images/prod-43-400.svg 400w, /images/prod-43-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Design Patterns — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "livros",
+    "tags": [
+      "sustentavel"
+    ],
+    "createdAt": "2024-08-16T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "44",
+    "title": "UX Writing 44",
+    "description": "UX Writing com qualidade premium, ideal para uso diário. Categoria livros.",
+    "price": 341.1,
+    "image": {
+      "src": "/images/prod-44-800.svg",
+      "srcSet": "/images/prod-44-400.svg 400w, /images/prod-44-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "UX Writing — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "livros",
+    "tags": [
+      "premium"
+    ],
+    "createdAt": "2024-09-17T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "45",
+    "title": "História da Tech 45",
+    "description": "História da Tech com qualidade premium, ideal para uso diário. Categoria livros.",
+    "price": 348.4,
+    "image": {
+      "src": "/images/prod-45-800.svg",
+      "srcSet": "/images/prod-45-400.svg 400w, /images/prod-45-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "História da Tech — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "livros",
+    "tags": [
+      "compacto",
+      "destaque"
+    ],
+    "createdAt": "2024-10-18T03:00:00.000Z",
+    "isNew": true,
+    "isOnSale": false
+  },
+  {
+    "id": "46",
+    "title": "Ficção Sci-Fi 46",
+    "description": "Ficção Sci-Fi com qualidade premium, ideal para uso diário. Categoria livros.",
+    "price": 355.7,
+    "image": {
+      "src": "/images/prod-46-800.svg",
+      "srcSet": "/images/prod-46-400.svg 400w, /images/prod-46-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Ficção Sci-Fi — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "livros",
+    "tags": [
+      "wireless"
+    ],
+    "createdAt": "2024-11-19T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "47",
+    "title": "Biografia Dev 47",
+    "description": "Biografia Dev com qualidade premium, ideal para uso diário. Categoria livros.",
+    "price": 363,
+    "image": {
+      "src": "/images/prod-47-800.svg",
+      "srcSet": "/images/prod-47-400.svg 400w, /images/prod-47-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Biografia Dev — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "livros",
+    "tags": [
+      "edicao-limitada"
+    ],
+    "createdAt": "2024-12-20T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "48",
+    "title": "Manual CSS Grid 48",
+    "description": "Manual CSS Grid com qualidade premium, ideal para uso diário. Categoria livros.",
+    "price": 370.3,
+    "image": {
+      "src": "/images/prod-48-800.svg",
+      "srcSet": "/images/prod-48-400.svg 400w, /images/prod-48-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Manual CSS Grid — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "livros",
+    "tags": [
+      "bestseller",
+      "destaque"
+    ],
+    "createdAt": "2024-01-21T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": false
+  },
+  {
+    "id": "49",
+    "title": "Testes Automatizados 49",
+    "description": "Testes Automatizados com qualidade premium, ideal para uso diário. Categoria livros.",
+    "price": 377.6,
+    "image": {
+      "src": "/images/prod-49-800.svg",
+      "srcSet": "/images/prod-49-400.svg 400w, /images/prod-49-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Testes Automatizados — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "livros",
+    "tags": [
+      "sustentavel"
+    ],
+    "createdAt": "2024-02-22T03:00:00.000Z",
+    "isNew": false,
+    "isOnSale": true
+  },
+  {
+    "id": "50",
+    "title": "Performance Web 50",
+    "description": "Performance Web com qualidade premium, ideal para uso diário. Categoria livros.",
+    "price": 384.9,
+    "image": {
+      "src": "/images/prod-50-800.svg",
+      "srcSet": "/images/prod-50-400.svg 400w, /images/prod-50-800.svg 800w",
+      "sizes": "(max-width: 600px) 100vw, (max-width: 1024px) 50vw, 33vw",
+      "alt": "Performance Web — imagem do produto",
+      "width": 800,
+      "height": 600
+    },
+    "category": "livros",
+    "tags": [
+      "premium"
+    ],
+    "createdAt": "2024-03-23T03:00:00.000Z",
+    "isNew": true,
+    "isOnSale": false
+  }
+]
